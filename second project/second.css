@@ -1,0 +1,172 @@
+body{
+    color: #222;
+    background-color: #f9f5ff;
+    line-height: 1.7em;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 40px 20px;
+    margin-bottom: 5px;
+}
+h1{
+    font-size: 3.2em;
+    font-weight: bolder;
+    max-width: 1500px;
+}
+h2{
+    font-size: 2.8em;
+    font-weight: bold;
+}
+h3{
+    font-size: 2.4em;
+    font-weight: bold;
+}
+.main-header{
+    border-bottom:2px  solid #9e9c9c ;
+    border-radius: 8px;
+}
+.maiwada{
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    padding: 20px 30px;
+    align-items: center;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    text-decoration: none;
+    background-color: #1dadbd;
+    padding: 10px 10px;
+    font-size: 1.2em;
+    border-radius: 6px;
+
+}
+.name{
+    text-decoration: none;
+    font-style: italic;
+    font-size: 4em;
+    color: #0a1931;
+    text-shadow: 4px 3px 3px rgb(0, 0, 1);
+}
+ul a{
+    color: #222;
+    text-decoration: none;
+    transition: 0.5s ease;
+}
+
+ul a:hover{
+    text-decoration: underline;
+    color: #3e3c3c;
+    text-shadow: 0.5px 1px 1px;
+    transform: scale(1px);
+}
+.actor{
+    background-color: #9e9c9c;
+    padding: 20px 15px;
+    margin-top: 40px;
+    padding-bottom: 50px;
+    text-align: center;
+    border-radius: 8px;
+}
+.actor p{
+    font-size: 1.2em;
+    padding-bottom: 30px;
+}
+.primary-btn{
+    background-color: #301d1d;
+    padding: 10px 15px;
+    color: #e8e0f5;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+.primary-btn:hover{
+    transform: scale(1.5);
+    color: white;
+    background-color:#5b3737 ;
+    font-size: 1.2em;
+}
+.cards-section{
+    background-color: #a9b7ba;
+    padding: 2px 7px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+.main-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 10px 20px;
+    margin: 40px 0px;
+}
+.divs{
+    border: 1px solid #95a9ad ;
+    background-color: #8ba1a5;
+    padding: 20px 10px;
+    border-radius: 8px;
+}
+.divs:hover{
+    box-shadow: 0 0 20px;
+    transform: translatey(-5px);
+}
+.picture-section{
+    background-color: #5277b0;
+    padding: 20px 20px;
+    margin-top:7px ;
+    border-radius: 10px;
+    padding-top: 20px;
+    text-align: center;
+}
+.page-picture{
+    gap: 70px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    justify-content: center;
+    align-items: center;
+}
+.picture{
+    border: 2px solid #365e9a;
+    padding: 2px;
+    background-color: #233959;
+    padding-top: 4px;
+    border-radius: 5px;
+    margin-bottom: 1px;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 3px 1px 3px;
+}
+.footer{
+    color: #2c538e;
+    font-style: italic;
+    background-color: #9e9c9c;
+    border:2px solid #e8e0f5;
+    border-radius: 4px;
+    padding: 15px 10px;
+    margin-top: 7px;
+}
+.footer a{
+    color: #1d51a0;
+    text-align: right;
+    display: inline;
+    float: right;
+    font-size: 1.5em;
+    text-decoration: none;
+    background-color: #838d8d;
+    padding: 3px;
+    border-radius: 10px;
+    border: 1px solid #bdd6c7;
+    margin-bottom: 1px;
+}
+.footer a:hover{
+    text-decoration: dotted;
+    color: #3e3c3c;
+    border-radius: 10px;
+    border: 1px solid;
+}
+.about-mai{
+    font-size: 1.2em;
+    line-height: 30px;
+
+}
